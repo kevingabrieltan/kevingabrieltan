@@ -10,7 +10,7 @@
 
 ### About Me
 
-I'm a student interested in software development and AI. I enjoy experimenting with different technologies, building personal projects, and figuring out how to turn ideas into something useful.
+I'm a student interested in software development and AI. I enjoy experimenting with new technologies, building personal projects, and turning ideas into useful applications.
 
 ### Tech Stack
 
@@ -18,13 +18,16 @@ I'm a student interested in software development and AI. I enjoy experimenting w
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,git,github,vscode&theme=dark" />
 </p>
 
-### Selected Projects
+### Featured Projects
 
-| Project | Description |
-|:--|:--|
-| **AI Transcriber** | Desktop transcription application using AI. |
-| **Kokoro TTS** | Exploring text-to-speech technology. |
-| **QueueLess** | Queue management system project. |
+**Kokoro TTS**
+- Exploring text-to-speech technology and AI-powered voice generation.
+
+**Incline Reps**
+- A fitness tracking application focused on workout logging, exercise tracking, and progress.
+
+**AI Transcriber**
+- A desktop transcription application built with Faster-Whisper, PySide6, and FFmpeg, supporting English and Filipino.
 
 ### GitHub Activity
 
