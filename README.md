@@ -27,9 +27,6 @@ I'm a student interested in software development and AI. I enjoy experimenting w
 
 ### Featured Projects
 
-**Kokoro TTS**
-- Exploring text-to-speech technology and AI-powered voice generation.
-
 **Incline Reps**
 - A fitness tracking application focused on workout logging, exercise tracking, and progress.
 
@@ -41,5 +38,5 @@ I'm a student interested in software development and AI. I enjoy experimenting w
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:647FFF,100:0A0A0C&height=2&section=footer" width="100%" />
   <br/>
-  <i>Just building things and figuring it out along the way..</i>
+  <i>Just building things and figuring it out along the way.</i>
 </p>
