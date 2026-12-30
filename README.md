@@ -14,8 +14,15 @@ I'm a student interested in software development and AI. I enjoy experimenting w
 
 ### Tech Stack
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,git,github,vscode&theme=dark" />
+</p>
+
+### AI Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ChatGPT-202123?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 </p>
 
 ### Featured Projects
@@ -28,17 +35,6 @@ I'm a student interested in software development and AI. I enjoy experimenting w
 
 **AI Transcriber**
 - A desktop transcription application built with Faster-Whisper, PySide6, and FFmpeg, supporting English and Filipino.
-
-### GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A0C&title_color=8298FF&icon_color=8298FF&text_color=FFFFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A0A0C&title_color=8298FF&text_color=FFFFFF" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0A0A0C&ring=8298FF&fire=8298FF&currStreakLabel=8298FF" width="70%" />
-</p>
 
 ---
 
